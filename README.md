@@ -1,3 +1,13 @@
+# Majesty Gold HD — Traditional Chinese (Taiwan) Patch
+
+A Traditional Chinese (Taiwan) localization patch for **Majesty Gold HD** on Steam, converted from HaoJun0823's Simplified Chinese patch: dictionary converted to Taiwan Traditional Chinese wording, font replaced with Source Han Sans HW TC.
+
+**Install:** Download the zip from [Releases](https://github.com/cofese32-png/Majesty-Gold-HD-TC/releases), extract `winmm.dll` and the `scripts` folder into your game folder next to `MajestyHD.exe` (the HD edition, AppID 73230 — not Gold Edition), then launch from Steam. Uninstall by deleting those two items.
+
+**Credits & license:** Original Simplified Chinese patch by [HaoJun0823](https://github.com/HaoJun0823/MajestyIExtend). Non-commercial use only (HJNCSA-1.0); redistribution must publish changes and keep attribution. Unofficial fan work, not affiliated with the game's rights holders. Back up your saves first.
+
+---
+
 # Majesty Gold HD 繁體中文補丁
 
 《Majesty Gold HD》（王權：幻想王國模擬）繁體中文（台灣）補丁。
