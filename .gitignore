@@ -1,0 +1,4 @@
+*.log
+scripts/hit.log
+scripts/miss.log
+scripts/rollback.log
